@@ -1,0 +1,24 @@
+{
+  "name": "shawl-store-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.12.0",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "latest",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
